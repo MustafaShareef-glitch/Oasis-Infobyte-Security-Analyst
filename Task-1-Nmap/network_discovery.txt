@@ -1,0 +1,31 @@
+# Nmap 7.993 scan initiated Wed Dec  2 01:38:14 2026 as: nmap -sn -oN C:\\Users\\smoha\\OneDrive\\Desktop\\Task-1-Nmap\\network_discovery.txt 192.168.31.0/24
+Nmap scan report for jiofiber.local.html (192.168.31.1)
+Host is up (0.082s latency).
+MAC Address: 58:CD:C9:04:6F:C6 (Cloud Network Technology Singapore PTE.)
+Nmap scan report for 192.168.31.27
+Host is up (0.37s latency).
+MAC Address: C6:D1:8E:F1:D8:8B (Unknown)
+Nmap scan report for iPhone.lan (192.168.31.60)
+Host is up (0.058s latency).
+MAC Address: 5A:51:06:D2:29:3D (Unknown)
+Nmap scan report for 192.168.31.90
+Host is up (0.12s latency).
+MAC Address: 5C:35:48:16:2D:D8 (Aditya Infotech)
+Nmap scan report for uplus-haier-0202-33be-v6-sapbz.lan (192.168.31.126)
+Host is up (0.075s latency).
+MAC Address: D8:E2:3F:60:33:BE (Qingdao Haier Technology)
+Nmap scan report for 192.168.31.131
+Host is up (0.19s latency).
+MAC Address: A4:86:DB:43:B6:8A (Guangdong Juan Intelligent Technology Joint Stock)
+Nmap scan report for V2105.lan (192.168.31.133)
+Host is up (0.24s latency).
+MAC Address: AE:35:3F:83:D6:79 (Unknown)
+Nmap scan report for uplus-haier-0202-fb60-v6-sapbz.lan (192.168.31.221)
+Host is up (0.055s latency).
+MAC Address: D8:E2:3F:5F:FB:60 (Qingdao Haier Technology)
+Nmap scan report for uplus-haier-0121-3861-v6-sapbz.lan (192.168.31.235)
+Host is up (0.14s latency).
+MAC Address: D8:E2:3F:D2:38:61 (Qingdao Haier Technology)
+Nmap scan report for LAPTOP-829VJ33G.lan (192.168.31.199)
+Host is up.
+# Nmap done at Wed Dec  2 01:38:43 2026 -- 256 IP addresses (10 hosts up) scanned in 29.27 seconds
